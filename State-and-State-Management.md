@@ -34,3 +34,9 @@ const state = {
 * Contextual layers
 * Search term
 * Search state
+
+## Redux First Router [router]
+
+## Map Component [map]
+
+## Widgets [widgets]
