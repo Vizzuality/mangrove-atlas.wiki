@@ -12,6 +12,8 @@ Inside Mapbox Studio we have to import the datasets as a tileset. If we want we 
 
 Before adding to the front end we have to add the tileset to [this layer in Mapbox Studio](https://studio.mapbox.com/styles/mangrove-atlas/ck03qgltm001w1dnvtz56yiz8/edit).
 
+This styles could be created for any member of the team but a designer should edit in some moment.
+
 ### 3. Adding to the front end
 
 After the layer has been added to the "Layer live" style, the front end team are able to add this layer taking the `mapboxgroup` id and then add to the layer spec file[here](https://github.com/Vizzuality/mangrove-atlas/blob/develop/src/config/data.json).
