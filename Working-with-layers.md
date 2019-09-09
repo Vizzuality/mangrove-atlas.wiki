@@ -33,7 +33,7 @@ NOTES:
 
 * Raster layers could not be styled by the front end, it could be styled and exported before.
 
-### 2. Create a style
+### 2. Create the style in the front end application
 
 As it could not be imported in Mapbox Studio, the front end team have to create the style manually in the application following this [example](https://docs.mapbox.com/mapbox-gl-js/example/map-tiles/).
 
