@@ -1,6 +1,8 @@
 # How to work with layers in Mangrove Atlas
 
-Depending on the kind of layers it could be:
+We designed this methodology in order to have Mapbox as the main layer's provider. More info about [Mapbox's way](https://docs.mapbox.com/studio-manual/overview/).
+
+Then, depending on the kind of layers it could be:
 
 ## Vector or raster layers (importing data)
 
